@@ -1,0 +1,62 @@
+## .NET / Visual Studio ##
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio directories ##
+.vs/
+.vscode/
+
+## Build results ##
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## NuGet ##
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+## Rider / JetBrains ##
+.idea/
+
+## OS files ##
+.DS_Store
+Thumbs.db
+
+## Environment / secrets ##
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+
+## Postman ##
+postman/collections/**/*.postman_environment.json
+
+## Node / React (payflow-frontend) ##
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.local
+.env.*.local
+
+## Vite ##
+payflow-frontend/node_modules/.vite/
